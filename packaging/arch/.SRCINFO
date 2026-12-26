@@ -1,6 +1,6 @@
 pkgbase = ptouch-studio
 	pkgdesc = Design and print labels for Brother P-touch tape cassettes over Bluetooth
-	pkgver = 0.3.0
+	pkgver = 0.3.1
 	pkgrel = 1
 	url = https://github.com/tombueng/ptouch-studio
 	arch = x86_64
@@ -14,7 +14,7 @@ pkgbase = ptouch-studio
 	depends = bluez-deprecated-tools
 	depends = cups
 	depends = printer-driver-ptouch
-	source = ptouch-studio-0.3.0.tar.gz::https://github.com/tombueng/ptouch-studio/archive/refs/tags/v0.3.0.tar.gz
+	source = ptouch-studio-0.3.1.tar.gz::https://github.com/tombueng/ptouch-studio/archive/refs/tags/v0.3.1.tar.gz
 	sha256sums = SKIP
 
 pkgname = ptouch-studio

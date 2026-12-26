@@ -52,13 +52,13 @@ the device directly — before every print.
 ### Debian, Ubuntu, Linux Mint
 
 ```bash
-sudo apt install ./ptouch-studio_0.3.0_amd64.deb
+sudo apt install ./ptouch-studio_0.3.1_amd64.deb
 ```
 
 ### Fedora, openSUSE
 
 ```bash
-sudo dnf install ./ptouch-studio-0.3.0-1.x86_64.rpm
+sudo dnf install ./ptouch-studio-0.3.1-1.x86_64.rpm
 ```
 
 ### Arch Linux

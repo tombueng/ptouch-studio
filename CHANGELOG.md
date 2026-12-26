@@ -6,6 +6,8 @@ and the project adheres to [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [0.3.1] — 2026-12-26
+
 ### Fixed
 
 - On a PT-P300BT, labels on 12 mm tape lost 0.85 mm of the text at the top and
@@ -155,6 +157,7 @@ First release.
   multi-copy jobs come out complete.
 - Packages for Debian/Ubuntu, Fedora/openSUSE and Arch, plus an AppImage.
 
+[0.3.1]: https://github.com/tombueng/ptouch-studio/releases/tag/v0.3.1
 [0.3.0]: https://github.com/tombueng/ptouch-studio/releases/tag/v0.3.0
 [0.2.0]: https://github.com/tombueng/ptouch-studio/releases/tag/v0.2.0
 [0.1.0]: https://github.com/tombueng/ptouch-studio/releases/tag/v0.1.0

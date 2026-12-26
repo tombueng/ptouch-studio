@@ -66,6 +66,15 @@
   <content_rating type="oars-1.1"/>
 
   <releases>
+    <release version="0.3.1" date="2026-12-26">
+      <description>
+        <p>A fix for the PT-P300BT.</p>
+        <ul>
+          <li>Labels on 12 mm tape are no longer cropped at the top and bottom on a
+          PT-P300BT, whose print head is 9 mm wide.</li>
+        </ul>
+      </description>
+    </release>
     <release version="0.3.0" date="2026-11-27">
       <description>
         <p>USB printers, pictures, QR codes and barcodes on labels, batch printing,
