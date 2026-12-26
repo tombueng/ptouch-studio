@@ -6,6 +6,12 @@ and the project adheres to [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+### Fixed
+
+- On a PT-P300BT, labels on 12 mm tape lost 0.85 mm of the text at the top and
+  bottom. The printer's head is 9 mm wide, not the 128 dots (18 mm) assumed for
+  an unknown model, and the layout now stays inside it (#8).
+
 ## [0.3.0] — 2026-11-27
 
 ### Added

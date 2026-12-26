@@ -121,6 +121,12 @@ void testTapeTable()
     s.tapeMm = 12.0;
     s.model = QStringLiteral("PT-2300");           // 112 dot head
     checkNear(s.printablePt() / PtPerMm, 10.73, 0.05, "narrow head, narrow tape unaffected");
+    // A 9 mm head on 12 mm tape: only what the head reaches is printable, and the
+    // Bluetooth name carries a serial number.
+    s.model = QStringLiteral("PT-P300BT1234");
+    checkNear(s.printablePt() / PtPerMm, 9.03, 0.05, "64 dot head limits 12 mm tape");
+    s.tapeMm = 9.0;
+    checkNear(s.printablePt() / PtPerMm, 7.34, 0.05, "9 mm tape is narrower than the head");
 }
 
 void testAutoSizeFillsTape()

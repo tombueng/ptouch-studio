@@ -55,6 +55,10 @@ const QList<PrinterModel> &printerModels()
         {QStringLiteral("PT-E550W"), 128, 180},
         {QStringLiteral("PT-E560BT"), 128, 180},
         {QStringLiteral("PT-H500"), 128, 180},
+        // The Cube takes 12 mm tape but prints only 9 mm of it: Brother's datasheet gives
+        // "9mm maximum print height" at 180 dpi, which is 64 dots. With the 128 dots assumed for
+        // an unknown model, a 12 mm label was cropped by 0.85 mm at both edges (issue #8).
+        {QStringLiteral("PT-P300BT"), 64, 180},
         {QStringLiteral("PT-P700"), 128, 180},
         {QStringLiteral("PT-P710BT"), 128, 180},
         {QStringLiteral("PT-P750W"), 128, 180},
